@@ -1,0 +1,17 @@
+{
+  "itemGroup.createmeltdown": "Example Mod Tab",
+  "block.createmeltdown.example_block": "Example Block",
+  "item.createmeltdown.example_item": "Example Item",
+  "block.createmeltdown.turbine_bearing": "Turbine Bearing",
+
+  "create.gui.assembly.exception.not_enough_turbine_blades": "Attached structure does not include enough blades: %1$s\nA minimum of %2$s are required",
+  "createmeltdown.turbine.blades_attached": "Turbine Blades Attached",
+
+  "createmeltdown.configuration.title": "Create Meltdown Configs",
+  "createmeltdown.configuration.section.createmeltdown.common.toml": "Create Meltdown Configs",
+  "createmeltdown.configuration.section.createmeltdown.common.toml.title": "Create Meltdown Configs",
+  "createmeltdown.configuration.items": "Item List",
+  "createmeltdown.configuration.logDirtBlock": "Log Dirt Block",
+  "createmeltdown.configuration.magicNumberIntroduction": "Magic Number Text",
+  "createmeltdown.configuration.magicNumber": "Magic Number"
+}

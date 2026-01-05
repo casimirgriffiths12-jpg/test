@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "createmeltdown:block/turbine_bearing",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "createmeltdown:block/turbine_bearing",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "createmeltdown:block/turbine_bearing",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "createmeltdown:block/turbine_bearing",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "createmeltdown:block/turbine_bearing"
+    },
+    "facing=west": {
+      "model": "createmeltdown:block/turbine_bearing",
+      "x": 90,
+      "y": 270
+    }
+  }
+}
